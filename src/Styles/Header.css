@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-icons {
+  display: flex;
+  gap: 15px;
+  font-size: 20px;
+  color: #555;
+}
+
+.header-icons i {
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.header-icons i:hover {
+  color: #007bff;
+}
+
+.search-upload {
+  flex: 1;
+  max-width: 500px;
+  display: flex;
+  align-items: center;
+  background: #f9f9f9;
+  border-radius: 25px;
+  padding: 5px 10px;
+  margin: 0 20px;
+}
+
+
+
+.upload-btn:hover {
+  background: #0056b3;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  color: #007bff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.header {
+  padding: 1px 20px;
+  text-align: center;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  background: linear-gradient(90deg, #33dde0ff, #9ed9daff);
+}
+
